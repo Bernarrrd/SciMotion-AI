@@ -1,0 +1,26 @@
+# 1. 严禁上传真实 API 密钥（重中之重！）
+.env
+*.env.local
+
+# 2. 屏蔽 Python 虚拟环境与缓存
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# 3. 屏蔽 Remotion 巨型依赖与本地视频产物
+remotion-sandbox/node_modules/
+remotion-sandbox/out/
+remotion-sandbox/build/
+remotion-sandbox/.remotion/
+
+# 4. 屏蔽版权音频文件（只保留目录说明，不传原曲）
+assets/bgm/*.mp3
+assets/bgm/*.wav
+assets/bgm/*.m4a
+assets/bgm/*.flac
+
+# 5. 屏蔽 IDE 本地配置
+.idea/
+.vscode/
+.DS_Store
